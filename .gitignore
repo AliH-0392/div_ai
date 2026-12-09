@@ -4,4 +4,5 @@ dataset.csv
 datasetler
 *.txt
 *.csv
+*.xlsx
 ignore
